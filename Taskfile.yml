@@ -69,13 +69,13 @@ tasks:
       - docker compose up -d --force-recreate
 
   down:
-    desc: "Stop Docker containers and remove them"
+    desc: "Stop Docker containers and remove them (keeps the vendor volume)"
     cmds:
-      - docker compose down -v
+      - docker compose down
 
   init:
     desc: "Initialize dev environment (build, composer install, up)"
     cmds:
       - task: build
-      - task: composer:install
       - task: up
+      - task: composer:install

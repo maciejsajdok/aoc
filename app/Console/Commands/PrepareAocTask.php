@@ -155,6 +155,7 @@ class PrepareAocTask extends Command
         $filename = app_path("Aoc/Year{$this->year}/Solution{$this->getFormattedDay()}.php");
         if (file_exists($filename)) {
             $this->info("File already exists at {$filename}");
+            return;
         }
 
         $stub = file_get_contents(app_path('Services/Aoc/Solution.stub'));

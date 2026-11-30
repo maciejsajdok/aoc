@@ -40,4 +40,10 @@ WORKDIR /app
 
 RUN php -m | grep -Ei 'dom|libxml'
 
+# Empty vendor dir owned by the runtime user, so the named "vendor" volume
+# (see docker-compose.yml) is initialised writable for composer.
+ARG UID=1000
+ARG GID=1000
+RUN mkdir -p /app/vendor && chown "${UID}:${GID}" /app/vendor
+
 CMD ["bash"]

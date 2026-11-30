@@ -4,10 +4,19 @@ services:
         build:
             context: .
             dockerfile: Dockerfile
+            args:
+                UID: "${UID:-1000}"
+                GID: "${GID:-1000}"
         container_name: aoc-php-cli
         working_dir: /app
         volumes:
             - .:/app
+            # vendor/ in a named volume: on Docker Desktop (Windows/macOS) reading it
+            # through the bind mount makes every artisan boot take ~8s instead of ~0.3s
+            - vendor:/app/vendor
         user: "${UID:-1000}:${GID:-1000}"
         tty: true
         stdin_open: true
+
+volumes:
+    vendor:
