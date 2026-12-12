@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6fe635ba89af3f3ddd70af52b26cbd16",
+    "content-hash": "a4da724faf8d17f3aa0d34aa3ec227a3",
     "packages": [
         {
             "name": "amphp/amp",
@@ -4590,6 +4590,56 @@
                 "source": "https://github.com/ramsey/uuid/tree/4.9.1"
             },
             "time": "2025-09-04T20:59:21+00:00"
+        },
+        {
+            "name": "remorhaz/int-rangesets",
+            "version": "v0.2.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/remorhaz/php-int-rangesets.git",
+                "reference": "73dfb86ed168c1858e96d8e3be2c2be524cbe6e6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/remorhaz/php-int-rangesets/zipball/73dfb86ed168c1858e96d8e3be2c2be524cbe6e6",
+                "reference": "73dfb86ed168c1858e96d8e3be2c2be524cbe6e6",
+                "shasum": ""
+            },
+            "require": {
+                "php": "~8.0 || ~8.1 || ~8.2"
+            },
+            "require-dev": {
+                "infection/infection": "^0.26 || ^0.27",
+                "phpunit/phpunit": "^9.5 || ^10",
+                "psalm/plugin-phpunit": "^0.18.4",
+                "squizlabs/php_codesniffer": "^3.7.2",
+                "vimeo/psalm": "^5.12"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Remorhaz\\IntRangeSets\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Edward Surov",
+                    "email": "zoohie@gmail.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Integer range sets manipulation",
+            "homepage": "https://github.com/remorhaz/php-int-rangesets",
+            "support": {
+                "issues": "https://github.com/remorhaz/php-int-rangesets/issues",
+                "source": "https://github.com/remorhaz/php-int-rangesets/tree/v0.2.1"
+            },
+            "time": "2023-06-14T14:02:44+00:00",
+            "published-time": "2023-06-14T14:24:42+00:00"
         },
         {
             "name": "revolt/event-loop",
